@@ -47,7 +47,7 @@ projects:
     secondary_label: "GitHub ↗"
     image: "/images/uni2_controllers.jpg"
     image_alt: "Modern Bluetooth gamepads supported by Bluepad32"
-    tags: ["C", "ESP32", "Bluetooth"]
+    tags: ["C", "ESP32", "RPi Pico", "Bluetooth"]
     summary: "Bluetooth gamepad, mouse, and keyboard host firmware for ESP32, Arduino, CircuitPython, and Raspberry Pi Pico W."
 
   - name: "Unijoysticle™ 2"
