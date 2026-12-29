@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: cocos2d
+category: retro computing
 date: "2008-08-16T04:14:00+00:00"
 guid: http://www.monociclo.com.ar/?p=59
 title: Dime cuales son estos juegos y te diré tu edad

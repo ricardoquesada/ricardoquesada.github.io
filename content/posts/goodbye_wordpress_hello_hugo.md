@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: misc
+category: tech
 tag:
 - hugo
 - wordpress
@@ -57,7 +57,7 @@ The one that I tried was `wp2hugo`, and it worked reasonably well.
     ```shell
     # In /tmp/ you will find a "generated" folder.
     cd /tmp/generated-...
-    
+
     # Run hugo
     hugo server
     ```
@@ -119,4 +119,3 @@ So far, I'm happy with the result. But time will tell...
 [clion]: https://www.jetbrains.com/clion/
 
 [hugo_comments]: https://gohugo.io/content-management/comments/
-

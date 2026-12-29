@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: towp8
+category: tech
 tag:
 - programming
 - windows phone

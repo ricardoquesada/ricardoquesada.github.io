@@ -1,5 +1,6 @@
 ---
 author: ricardoquesada
+category: retro computing
 date: "2015-12-13T08:28:26+00:00"
 guid: http://retro.moe/?p=1220
 tag:

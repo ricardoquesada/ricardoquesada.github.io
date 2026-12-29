@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: misc
+category: tech
 date: "2015-05-30T04:42:44+00:00"
 guid: http://towp8.com/?p=924
 tag:

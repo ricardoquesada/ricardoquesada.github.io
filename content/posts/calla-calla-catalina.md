@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: misc
+category: personal
 date: "2008-12-22T22:57:00+00:00"
 guid: http://www.monociclo.com.ar/?p=76
 title: Calla Calla Catalina

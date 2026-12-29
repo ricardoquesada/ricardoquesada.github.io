@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: retro computing
+category: embedded
 date: "2020-12-31T18:20:10+00:00"
 guid: http://retro.moe/?p=2335
 tag:

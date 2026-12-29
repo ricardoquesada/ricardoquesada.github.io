@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: towp8
+category: tech
 tag:
 - windows phone
 date: "2014-04-04T07:02:46+00:00"

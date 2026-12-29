@@ -2,7 +2,7 @@
 date: "2026-01-17T06:11:15-08:00"
 title: "Knitting Hello World"
 author: ricardoquesada
-category: knitting
+category: crafts
 tag:
   - knitting
   - cuello

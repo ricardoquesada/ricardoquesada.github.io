@@ -1,10 +1,11 @@
 ---
 author: ricardoquesada
-category: towp8
+category: tech
 date: "2014-04-04T08:47:45+00:00"
 guid: http://riq64.wordpress.com/?p=20
 tag:
 - msdn
+- windows phone
 title: To MSDN or not to MSDN
 url: /2014/04/04/to-msdn-or-not-to-msdn/
 

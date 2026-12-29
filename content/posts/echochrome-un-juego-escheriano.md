@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: misc
+category: personal
 tag:
 - video game
 date: "2008-07-31T13:02:00+00:00"

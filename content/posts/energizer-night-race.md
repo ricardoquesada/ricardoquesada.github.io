@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: misc
+category: sports
 tag:
 - carrera
 date: "2009-11-16T03:29:04+00:00"

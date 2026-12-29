@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: misc
+category: sports
 tag:
 - formula1
 - rugby
