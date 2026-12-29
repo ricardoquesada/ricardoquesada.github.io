@@ -8,7 +8,7 @@ url: /2008/08/22/maldito-cable-mini-dvi-vga/
 
 ---
 
-[![](http://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Apple-minidvi-vga.JPG/800px-Apple-minidvi-vga.JPG)](http://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Apple-minidvi-vga.JPG/800px-Apple-minidvi-vga.JPG)
+![Apple Mini-DVI to VGA adapter](/images/apple-minidvi-vga.jpg)
 
 Por Dios,  
 Hoy con Lucio dimos una charla sobre [cocos2d](http://cocos2d.org/). Salió bien.

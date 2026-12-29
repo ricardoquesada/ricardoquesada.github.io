@@ -15,5 +15,5 @@ one ([towp8.com](http://towp8.com)).
 I divided them in categories:
 
 - The unicycle blog is using the "[unicycle](/category/unicycle/)" category.
-- This blog is using the ~~"[programming](/category/programming/)"~~ category. *
-  *UPDATE 2025-07-28**: "[towp8](/category/towp8)"
+- This blog is using the ~~"programming"~~ category. **UPDATE 2025-07-28**:
+  ~~"towp8"~~ → "[tech](/category/tech/)"

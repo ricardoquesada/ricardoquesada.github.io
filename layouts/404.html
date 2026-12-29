@@ -1,0 +1,19 @@
+{{- define "main" }}
+<section class="not-found-box" aria-label="Page not found">
+  <pre class="not-found-terminal">**** 404 NOT FOUND ****
+
+?FILE NOT FOUND  ERROR
+
+READY.
+<span class="not-found-cursor" aria-hidden="true">█</span></pre>
+  <p class="not-found-message">
+    That page could not be found — it may have moved or the URL might have a typo.
+  </p>
+  <nav class="not-found-actions" aria-label="Helpful links">
+    <a class="not-found-primary" href="/">← Home</a>
+    <a href="/search/">Search</a>
+    <a href="/projects/">Projects</a>
+    <a href="/category/">Topics</a>
+  </nav>
+</section>
+{{- end }}{{/* end main */ -}}

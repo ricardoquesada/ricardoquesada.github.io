@@ -125,7 +125,7 @@ Features:
   play [Gyruss](http://gamebase64.com/search.php?f=0&t=0&s=gyruss&searchSubmit=Go%21&d=18&h=1&a=0)
   and Gyruss-like video games.
 - Commodore Home mode:
-  For "[Commodore Home](/2016/10/31/retro-challenge-commodore-home/)", home
+  For "[Commodore Home](/2016/10/31/retrochallenge-commodore-home/)", home
   automation for the masses, not the classes
 
 **Download**

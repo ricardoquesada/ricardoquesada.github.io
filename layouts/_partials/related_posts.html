@@ -1,0 +1,21 @@
+{{- if eq .Section "posts" }}
+{{- $related := site.RegularPages.Related . | first 4 }}
+{{- if gt (len $related) 0 }}
+<section class="related-posts" aria-label="Related posts">
+  <h2 class="related-posts-heading">Related Posts</h2>
+  <div class="related-posts-grid">
+    {{- range $related }}
+    <a class="related-post-card" href="{{ .Permalink }}">
+      <span class="related-post-title">{{ .Title }}</span>
+      <span class="related-post-meta">
+        {{- if not .Date.IsZero }}{{ .Date.Format "Jan 2, 2006" }}{{ end -}}
+        {{- range (.GetTerms "category") | first 1 }}
+        &nbsp;·&nbsp;<span class="related-post-cat">{{ .LinkTitle }}</span>
+        {{- end }}
+      </span>
+    </a>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+{{- end }}

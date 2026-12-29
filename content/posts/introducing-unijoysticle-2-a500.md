@@ -57,7 +57,7 @@ photos and videos to make it easier to read for the user:
 
 ### How to get one
 
-[![](https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png)](https://www.tindie.com/stores/riq)
+[![Tindie Store](/images/tindie_logo.png)](https://www.tindie.com/stores/riq)
 
 I sell ready-to-use Unijoysticle 2 A500 devices, fully-tested, with latest
 firmware at $35:

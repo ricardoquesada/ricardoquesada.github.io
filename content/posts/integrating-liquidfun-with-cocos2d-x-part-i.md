@@ -11,7 +11,7 @@ url: /2014/04/23/integrating-liquidfun-with-cocos2d-x-part-i/
 
 ---
 
-![LiquidFun Testbed + Cocos2d-x](https://camo.githubusercontent.com/024bc94a0b655472808a1073611f72bff59f3f50/68747470733a2f2f6c68332e676f6f676c6575736572636f6e74656e742e636f6d2f2d64705a666f5a3776472d512f553153304746486d6879492f41414141414141413735492f574b6e764e7334597069382f733430302f494d475f303031322e6a7067)
+![LiquidFun Testbed + Cocos2d-x](/images/liquidfun_cocos2d_img_0012.jpg)
 
 *LiquidFun Testbed + Cocos2d-x*
 

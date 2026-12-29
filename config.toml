@@ -81,6 +81,11 @@ name = "Email"
 title = "email"
 url = "mailto:unijoysticle@gmail.com"
 
+[[params.socialIcons]]
+name = "rss"
+title = "RSS Feed"
+url = "/feed.xml"
+
 [params.homeInfoParams]
 Title = "Welcome to Retro Moe"
 Content = "👋 I'm **Ricardo Quesada** — building retro-computing tools, microcontroller firmware, hardware adapters, and pixel-art machine embroidery. Previously created [Cocos2d](https://en.wikipedia.org/wiki/Cocos2d) and [Tenés Empanadas Graciela](https://en.wikipedia.org/wiki/Ten%C3%A9s_Empanadas_Graciela). [More about me →](/about/)"
@@ -146,3 +151,20 @@ block = true
 [services]
 [services.googleAnalytics]
 id = 'G-WRBM1M6CST'
+
+[related]
+includeNewer = true
+threshold = 60
+toLower = true
+
+[[related.indices]]
+name = "category"
+weight = 100
+
+[[related.indices]]
+name = "tag"
+weight = 80
+
+[[related.indices]]
+name = "date"
+weight = 10

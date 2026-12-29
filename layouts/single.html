@@ -1,5 +1,9 @@
 {{- define "main" }}
 
+{{- if eq .Section "posts" }}
+<div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+{{- end }}
+
 <article class="post-single">
   <header class="post-header">
     {{ partial "breadcrumbs.html" . }}
@@ -54,6 +58,7 @@
       {{- end }}
     </ul>
     {{- end }}
+    {{- partial "related_posts.html" . }}
     {{- if (.Param "ShowPostNavLinks") }}
     {{- partial "post_nav_links.html" . }}
     {{- end }}

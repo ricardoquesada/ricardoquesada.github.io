@@ -98,7 +98,7 @@ longer offering the Kit (which was $35). This is two-fold:
 Better for the users (don't have to send me an email), better for me (spend less
 time).
 
-[![](https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png)](https://www.tindie.com/products/riq/unijoysticle-2/)
+[![Tindie Store](/images/tindie_logo.png)](https://www.tindie.com/products/riq/unijoysticle-2/)
 
 ### This that hasn't changed
 

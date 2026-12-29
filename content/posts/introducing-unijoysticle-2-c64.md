@@ -40,7 +40,7 @@ Games that were modified to take full advantage of Unijoysticle features:
 
 ### How to get one
 
-[![](https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png)](https://www.tindie.com/products/riq/unijoysticle-2-c64-gamepad-for-commodore-64/)
+[![Tindie Store](/images/tindie_logo.png)](https://www.tindie.com/products/riq/unijoysticle-2-c64-gamepad-for-commodore-64/)
 
 I sell ready-to-use Unijoysticle 2 C64 devices, fully-tested, with the latest
 firmware at $39:

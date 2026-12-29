@@ -619,6 +619,171 @@ dialog.img-lightbox[open] {
     font-family: var(--font-mono);
 }
 
+/* Reading progress bar (posts only) */
+.reading-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--accent);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    z-index: 1000;
+    pointer-events: none;
+}
+
+/* Related posts grid */
+.related-posts {
+    margin: 1.5rem 0;
+}
+
+.related-posts-heading {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--secondary);
+    margin-bottom: 0.75rem;
+}
+
+.related-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.related-post-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 12px 14px;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.related-post-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+.related-post-title {
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--primary);
+}
+
+.related-post-meta {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--secondary);
+}
+
+.related-post-cat {
+    color: var(--accent);
+}
+
+/* Search keyboard hint */
+.search-hint {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--secondary);
+    margin: 0.55rem 0 0;
+}
+
+.search-hint code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--primary);
+}
+
+.search-hint kbd {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    color: var(--primary);
+}
+
+/* Retro C64 404 page */
+.not-found-box {
+    max-width: 560px;
+    margin: 3rem auto;
+    text-align: center;
+}
+
+.not-found-terminal {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+    padding: 1.5rem 1.75rem;
+    margin: 0 auto 1.25rem;
+    border-radius: var(--radius);
+    background: #352879;
+    color: #9e93f0;
+    border: 6px solid #7869c4;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
+    overflow-x: auto;
+}
+
+.not-found-cursor {
+    animation: c64-blink 1s step-end infinite;
+}
+
+@keyframes c64-blink {
+    50% { opacity: 0; }
+}
+
+.not-found-message {
+    font-size: 15.5px;
+    color: var(--secondary);
+    margin-bottom: 1.25rem;
+}
+
+.not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.not-found-actions a {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: var(--entry);
+    color: var(--primary);
+    transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.not-found-actions a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.not-found-actions a.not-found-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.not-found-actions a.not-found-primary:hover {
+    background: var(--accent-hover);
+    color: #fff;
+}
+
 /* Responsive tweaks */
 @media screen and (max-width: 640px) {
     .entry-body {
@@ -635,7 +800,8 @@ dialog.img-lightbox[open] {
 
     .product-models-grid,
     .gallery-cols-2,
-    .gallery-cols-3 {
+    .gallery-cols-3,
+    .related-posts-grid {
         grid-template-columns: 1fr;
     }
 }
@@ -646,8 +812,13 @@ dialog.img-lightbox[open] {
     .product-model-card,
     .cta-button,
     .post-entry,
+    .related-post-card,
     .searchResults li {
         transition: none;
         transform: none;
+    }
+
+    .not-found-cursor {
+        animation: none;
     }
 }
