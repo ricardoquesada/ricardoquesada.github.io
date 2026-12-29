@@ -19,22 +19,31 @@ DualSense or Nintendo Switch controllers
 
 ## Unijoysticle C64 / A500 / 800XL
 
-| [C64][C64_tindie] | [A500][A500_tindie] | [800XL][800XL_tindie] |
-|:-----------------:|:-------------------:|:---------------------:|
-|  ![][C64_image]   |   ![][A500_image]   |   ![][800XL_image]    |
+<div class="product-models-grid">
+  <a class="product-model-card" href="https://www.tindie.com/products/riq/unijoysticle-2-c64-gamepad-for-commodore-64/" target="_blank" rel="noopener noreferrer">
+    <img src="/images/uni2_c64_front.jpg" alt="Unijoysticle 2 C64 adapter for Commodore 64" loading="lazy" />
+    <span class="product-model-title">C64</span>
+    <span class="product-model-sub">Commodore 64 / 128 / SX-64</span>
+  </a>
+  <a class="product-model-card" href="https://www.tindie.com/products/riq/unijoysticle-2-a500-gamepadmouse-for-amiga/" target="_blank" rel="noopener noreferrer">
+    <img src="/images/uni2_a500_front.jpg" alt="Unijoysticle 2 A500 adapter for Commodore Amiga" loading="lazy" />
+    <span class="product-model-title">A500</span>
+    <span class="product-model-sub">Amiga 500 / 1200 (gamepad &amp; mouse)</span>
+  </a>
+  <a class="product-model-card" href="https://www.tindie.com/products/riq/unijoysticle-2-800xl-gamepad-for-atari-800xl/" target="_blank" rel="noopener noreferrer">
+    <img src="/images/uni2_800xl_front.jpg" alt="Unijoysticle 2 800XL adapter for Atari 800XL" loading="lazy" />
+    <span class="product-model-title">800XL</span>
+    <span class="product-model-sub">Atari 800XL / 600XL</span>
+  </a>
+</div>
 
-[C64_tindie]: https://www.tindie.com/products/riq/unijoysticle-2-c64-gamepad-for-commodore-64/
-[A500_tindie]: https://www.tindie.com/products/riq/unijoysticle-2-a500-gamepadmouse-for-amiga/
-[800XL_tindie]: https://www.tindie.com/products/riq/unijoysticle-2-800xl-gamepad-for-atari-800xl/
-[C64_image]: /images/uni2_c64_front.jpg
-[A500_image]: /images/uni2_a500_front.jpg
-[800XL_image]: /images/uni2_800xl_front.jpg
+Different models tailored for different computers.
 
-Different models tailored for different computers
+<p class="cta-row">
+  <a class="cta-button" href="https://www.tindie.com/stores/riq" target="_blank" rel="noopener noreferrer">Buy on Tindie Store →</a>
+</p>
 
-Purchase them from my [Tindie store](https://www.tindie.com/stores/riq):
-
-[![](/images/tindie_logo.png)](https://www.tindie.com/stores/riq)
+[![Tindie Store](/images/tindie_logo.png)](https://www.tindie.com/stores/riq)
 
 I also trade them. One of my products for one of yours.
 Interested? Contact me at:
@@ -46,7 +55,7 @@ Interested? Contact me at:
 
 ## Supported Controllers
 
-![](/images/uni2_controllers.jpg)
+![Supported modern Bluetooth controllers](/images/uni2_controllers.jpg)
 
 Supports most, if not all, modern Bluetooth controllers:
 
@@ -88,7 +97,7 @@ Supports most, if not all, modern Bluetooth controllers:
 
 ## Open Source / Open Hardware
 
-![](/images/oshw-logo-200-px.webp)
+![Open Source Hardware logo](/images/oshw-logo-200-px.webp)
 
 The entire project is open source / open hardware:
 

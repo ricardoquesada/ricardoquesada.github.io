@@ -1,0 +1,44 @@
+{{- if eq .Kind "page" }}
+<dialog id="img-lightbox" class="img-lightbox" aria-label="Image preview">
+    <button type="button" class="img-lightbox-close" aria-label="Close image preview">×</button>
+    <img class="img-lightbox-img" src="" alt="" />
+    <p class="img-lightbox-caption"></p>
+</dialog>
+<script>
+    (function () {
+        const dialog = document.getElementById("img-lightbox");
+        if (!dialog || typeof dialog.showModal !== "function") return;
+
+        const imgEl = dialog.querySelector(".img-lightbox-img");
+        const captionEl = dialog.querySelector(".img-lightbox-caption");
+        const closeBtn = dialog.querySelector(".img-lightbox-close");
+
+        document.querySelectorAll(".post-content img").forEach((img) => {
+            if (img.closest("a")) return;
+            const markIfLarge = () => {
+                if (img.naturalWidth >= 120) {
+                    img.dataset.zoomable = "true";
+                }
+            };
+            if (img.complete) {
+                markIfLarge();
+            } else {
+                img.addEventListener("load", markIfLarge, { once: true });
+            }
+            img.addEventListener("click", () => {
+                if (img.dataset.zoomable !== "true") return;
+                imgEl.src = img.currentSrc || img.src;
+                imgEl.alt = img.alt || "";
+                captionEl.textContent = img.alt || "";
+                captionEl.hidden = !img.alt;
+                dialog.showModal();
+            });
+        });
+
+        closeBtn.addEventListener("click", () => dialog.close());
+        dialog.addEventListener("click", (e) => {
+            if (e.target === dialog) dialog.close();
+        });
+    })();
+</script>
+{{- end }}

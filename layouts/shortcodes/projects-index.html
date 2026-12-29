@@ -1,0 +1,21 @@
+{{- $projects := hugo.Data.projects.projects -}}
+{{- $active := where $projects "status" "active" -}}
+{{- $archived := where $projects "status" "archived" -}}
+
+{{- with $active }}
+<h3>Currently Maintained</h3>
+<ul>
+  {{- range . }}
+  <li><strong><a href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .name }}</a></strong> — {{ .summary }}</li>
+  {{- end }}
+</ul>
+{{- end }}
+
+{{- with $archived }}
+<h3>Past / No Longer Maintained</h3>
+<ul>
+  {{- range . }}
+  <li><strong><a href="{{ .url }}"{{ if hasPrefix .url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .name }}</a></strong> — {{ .summary }}</li>
+  {{- end }}
+</ul>
+{{- end }}

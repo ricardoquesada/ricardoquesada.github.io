@@ -1,0 +1,89 @@
+# Single source of truth for projects shown on:
+# - Homepage hero strip (layouts/_partials/home_info.html)
+# - /projects/ showcase (layouts/shortcodes/projects-showcase.html)
+# - /about/ bio index (layouts/shortcodes/projects-index.html)
+#
+# Set status to "active" (currently maintained) or "archived" (past / no longer maintained).
+
+projects:
+  - name: "Regenerator 2000"
+    status: active
+    url: "/regenerator2000/"
+    url_label: "Docs & Examples →"
+    secondary_url: "https://github.com/ricardoquesada/regenerator2000"
+    secondary_label: "GitHub ↗"
+    image: "/images/regenerator2000_logo.png"
+    image_alt: "Regenerator 2000 logo"
+    tags: ["Rust", "6502", "C64"]
+    summary: "Interactive 6502 disassembler with a modern TUI, live VICE debugger, built-in binary unpacker, scopes, themes, and MCP server support."
+
+  - name: "Pixem"
+    status: active
+    url: "/pixem/"
+    url_label: "Docs & Guide →"
+    secondary_url: "https://github.com/ricardoquesada/pixem"
+    secondary_label: "GitHub ↗"
+    image: "/images/pixem_v0_5_1_realistic_view.png"
+    image_alt: "Pixem realistic stitch preview"
+    tags: ["Python", "PySide6", "Embroidery"]
+    summary: "Desktop app that turns pixel art and PETSCII/ATASCII text into machine embroidery files with its own digitizing engine and stitch simulator."
+
+  - name: "VChar64"
+    status: active
+    url: "/vchar64/"
+    url_label: "Docs →"
+    secondary_url: "https://github.com/ricardoquesada/vchar64"
+    secondary_label: "GitHub ↗"
+    image: "/images/vchar64_screenshot.png"
+    image_alt: "VChar64 screenshot"
+    tags: ["C++", "Qt", "C64"]
+    summary: "Cross-platform Commodore 64 charset, tileset, and map editor built for retro game developers and demosceners."
+
+  - name: "Bluepad32"
+    status: active
+    url: "/bluepad32/"
+    url_label: "Docs →"
+    secondary_url: "https://github.com/ricardoquesada/bluepad32"
+    secondary_label: "GitHub ↗"
+    image: "/images/uni2_controllers.jpg"
+    image_alt: "Modern Bluetooth gamepads supported by Bluepad32"
+    tags: ["C", "ESP32", "Bluetooth"]
+    summary: "Bluetooth gamepad, mouse, and keyboard host firmware for ESP32, Arduino, CircuitPython, and Raspberry Pi Pico W."
+
+  - name: "Unijoysticle™ 2"
+    short_name: "Unijoysticle 2"
+    status: active
+    url: "/unijoysticle2/"
+    url_label: "Overview →"
+    secondary_url: "https://www.tindie.com/stores/riq/"
+    secondary_label: "Tindie Store ↗"
+    image: "/images/uni2_c64_front.jpg"
+    image_alt: "Unijoysticle 2 hardware adapter for Commodore 64"
+    tags: ["Hardware", "Bluetooth", "Retro"]
+    summary: "Open-hardware Bluetooth adapter to use modern DualSense, Switch, and Xbox controllers on Commodore 64, Amiga, and Atari computers."
+
+  - name: "Unijoysticle™ & The Uni Games"
+    status: archived
+    url: "/unijoysticle/"
+    url_label: "Overview →"
+    secondary_url: "https://github.com/ricardoquesada/unijoysticle"
+    secondary_label: "GitHub ↗"
+    summary: "Original ESP8266 WiFi joystick adapter and Commodore 64 game controlled by riding a real unicycle — featured in The Verge and Hackaday. Superseded by Unijoysticle™ 2."
+
+  - name: "Cocos2d"
+    status: archived
+    url: "https://en.wikipedia.org/wiki/Cocos2d"
+    url_label: "Wikipedia ↗"
+    summary: "Open-source 2D game engine originally created for Python and iPhone, powering thousands of mobile and desktop games."
+
+  - name: "Tenés Empanadas Graciela"
+    status: archived
+    url: "https://en.wikipedia.org/wiki/Ten%C3%A9s_Empanadas_Graciela"
+    url_label: "Wikipedia ↗"
+    summary: "Free/open-source Risk-inspired strategy game written in C/GTK."
+
+  - name: "Commodore 64 Intros & Demos"
+    status: archived
+    url: "https://csdb.dk/scener/?id=27743"
+    url_label: "CSDb ↗"
+    summary: "Demoscene releases, chipdisks, and 6502/8088 size-coding experiments."

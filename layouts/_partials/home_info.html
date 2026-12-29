@@ -1,0 +1,35 @@
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+    </header>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    {{- with hugo.Data.projects.projects }}
+    {{- $active := where . "status" "active" }}
+    {{- if gt (len $active) 0 }}
+    <nav class="featured-projects-strip" aria-label="Active projects">
+        <span class="strip-label">Active:</span>
+        {{- range $active }}
+        <a href="{{ .url }}">{{ .short_name | default .name }}</a>
+        {{- end }}
+        <a class="featured-all" href="/projects/">All Projects →</a>
+    </nav>
+    {{- end }}
+    {{- end }}
+    {{- with site.Taxonomies.category }}
+    <nav class="topic-pills" aria-label="Browse by topic">
+        <span class="strip-label">Topics:</span>
+        {{- range first 6 .ByCount }}
+        <a href="{{ .Page.Permalink }}">{{ .Page.LinkTitle }} <sup>{{ .Count }}</sup></a>
+        {{- end }}
+        <a class="topic-pills-all" href="/category/">All Topics</a>
+    </nav>
+    {{- end }}
+    <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
+    </footer>
+</article>
+{{- end -}}

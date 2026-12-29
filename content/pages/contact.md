@@ -7,7 +7,7 @@ url: /contact/
 
 ---
 
-**IMPORANT:** For Bluepad32 / Unijoysticle questions use our Discord server
+**IMPORTANT:** For Bluepad32 / Unijoysticle questions use our Discord server
 instead:
 
 [![](/images/discord_logo.jpeg)](https://discord.gg/r5aMn6Cw5q)

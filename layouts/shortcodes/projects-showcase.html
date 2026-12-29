@@ -1,0 +1,45 @@
+{{- $projects := hugo.Data.projects.projects -}}
+{{- $active := where $projects "status" "active" -}}
+{{- $archived := where $projects "status" "archived" -}}
+
+{{- with $active }}
+<h2 id="currently-maintained">Currently Maintained</h2>
+<div class="projects-grid">
+  {{- range $index, $p := . }}
+  <article class="project-card">
+    <a class="project-card-media" href="{{ $p.url }}"{{ if hasPrefix $p.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>
+      <img src="{{ $p.image }}" alt="{{ $p.image_alt | default $p.name }}" loading="{{ cond (lt $index 2) "eager" "lazy" }}" decoding="async" />
+    </a>
+    <div class="project-card-body">
+      <h3><a href="{{ $p.url }}"{{ if hasPrefix $p.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $p.name }}</a></h3>
+      <p class="project-card-desc">{{ $p.summary }}</p>
+      {{- with $p.tags }}
+      <div class="project-card-tags">
+        {{- range . }}<span>{{ . }}</span>{{ end }}
+      </div>
+      {{- end }}
+      <div class="project-card-links">
+        <a href="{{ $p.url }}"{{ if hasPrefix $p.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $p.url_label | default "Learn more →" }}</a>
+        {{- with $p.secondary_url }}
+        <a href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $p.secondary_label | default "Link ↗" }}</a>
+        {{- end }}
+      </div>
+    </div>
+  </article>
+  {{- end }}
+</div>
+{{- end }}
+
+{{- with $archived }}
+<h2 id="past-projects">Past / No Longer Maintained</h2>
+<ul class="archived-projects-list">
+  {{- range $p := . }}
+  <li>
+    <strong><a href="{{ $p.url }}"{{ if hasPrefix $p.url "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $p.name }}</a></strong> — {{ $p.summary }}
+    {{- with $p.secondary_url }}
+    <a class="archived-project-secondary" href="{{ . }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $p.secondary_label | default "Link ↗" }}</a>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>
+{{- end }}

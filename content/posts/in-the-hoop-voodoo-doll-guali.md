@@ -1,6 +1,7 @@
 ---
 date: '2025-11-16T19:07:37-08:00'
 title: 'In-the-Hoop Voodoo Doll - Guali'
+category: embroidery
 tag:
   - rag doll
   - voodoo

@@ -1,6 +1,6 @@
 ---
 author: ricardoquesada
-category: retro-computing
+category: retro computing
 tag:
   - c64
   - assembly

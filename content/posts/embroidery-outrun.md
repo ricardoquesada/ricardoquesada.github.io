@@ -2,6 +2,7 @@
 author: ricardoquesada
 date: '2025-10-06T22:29:41-07:00'
 title: 'Embroidering Outrun'
+category: embroidery
 tag:
   - embroidery
   - outrun

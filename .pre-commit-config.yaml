@@ -4,6 +4,8 @@
 # - `themes/` contains upstream git submodules and is excluded from all hooks.
 # - `layouts/rss.xml` is a Hugo Go template rather than standalone XML, so `check-xml`
 #   is intentionally omitted.
+# - `layouts/index.json` is a Hugo Go template rather than standalone JSON, so it is
+#   excluded from `check-json`.
 # - `check-added-large-files` allows up to 6 MB to accommodate high-resolution craft
 #   and hardware photos in `static/images/` while blocking accidental videos or archives.
 
@@ -31,6 +33,7 @@ repos:
       - id: check-yaml
       - id: check-toml
       - id: check-json
+        exclude: '^layouts/index\.json$'
       - id: mixed-line-ending
         args: ["--fix=lf"]
       - id: trailing-whitespace
@@ -88,4 +91,4 @@ repos:
           hugo --gc --minify --noBuildLock --destination "$tmp"'
         language: system
         pass_filenames: false
-        files: '^(config\.toml|content/|layouts/|archetypes/|assets/|static/)'
+        files: '^(config\.toml|content/|data/|layouts/|archetypes/|assets/|static/)'

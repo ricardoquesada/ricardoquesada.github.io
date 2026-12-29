@@ -2,6 +2,7 @@
 date: "2026-11-01T10:36:10-08:00"
 title: "Halloween 2026 costume - Jorge"
 author: ricardoquesada
+category: misc
 tag:
   - Paper Mache
   - Halloween

@@ -2,14 +2,14 @@
 date: '2025-08-04T20:20:39-07:00'
 draft: true
 title: 'C64 Assembler Tutorial - Making a Chipdisk (intermediate)'
-category: retrocomputing
+category: retro computing
 tag:
 - pvm
 ---
 
 # Introduction
 
-This is an "intermediate level" tutorial. It assumes that you already know 
+This is an "intermediate level" tutorial. It assumes that you already know
 Commodore 64 assembly, how to program sprites and other basic graphics tricks.
 
 In particular, this tutorial describes the different tips and tricks used to
@@ -18,7 +18,7 @@ create this chipdisk:
 {{< youtube dzeQ2irb04k >}}
 
 Alternative, if you cannot watch the video, download the d64 file from here: [chipdisk-nac.d64](https://github.com/c64scene-ar/chipdisk-nac-vol.1/raw/master/bin/chipdisk-nac.d64)
- 
+
 Okay, let's start.
 
 Playing a sid on a Commodore 64 is simple:
@@ -674,7 +674,7 @@ And to convert to Drean is similar:
 > NTSC, Drean respectively (`0.985248` Mhz, `1.022727` Mhz, `1.023440`
 > Mhz). The fastest is the Drean, and the slowest is PAL.
 {.note}
- 
+
 To know the speed of an existing sid, some disassembly is required. We
 have to search for code that changes registers `$dc04/$dc05`. Eg:
 something like this:

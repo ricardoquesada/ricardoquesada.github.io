@@ -1,6 +1,7 @@
 ---
 date: '2025-11-09T18:30:49-08:00'
 title: 'Embroidering International Tennis'
+category: embroidery
 tag:
   - embroidery
   - international tennis

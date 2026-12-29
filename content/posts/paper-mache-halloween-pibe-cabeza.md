@@ -1,6 +1,7 @@
 ---
 date: '2025-11-02T10:09:14-08:00'
 title: 'Halloween 2025 costume - Pibe Cabeza'
+category: misc
 tag:
   - Paper Mache
   - Halloween

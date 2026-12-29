@@ -1,0 +1,33 @@
+{{- $maxContent := 1500 -}}
+{{- with site.Params.search -}}
+    {{- with .contentlength }}{{ $maxContent = int . }}{{ end -}}
+{{- end -}}
+
+{{- $index := slice -}}
+{{- range site.RegularPages -}}
+    {{- if and (not .Params.searchHidden) (ne .Layout `archives`) (ne .Layout `search`) }}
+        {{- $entry := dict "title" .Title "permalink" .RelPermalink -}}
+        {{- if not .Date.IsZero -}}
+            {{- $entry = merge $entry (dict "date" (.Date.Format "Jan 2, 2006")) -}}
+        {{- end -}}
+        {{- with (or .Params.category .Params.categories) -}}
+            {{- $entry = merge $entry (dict "category" .) -}}
+        {{- end -}}
+        {{- with (or .Params.tag .Params.tags) -}}
+            {{- $entry = merge $entry (dict "tag" .) -}}
+        {{- end -}}
+        {{- $summary := .Description | default (.Summary | plainify | htmlUnescape) | strings.TrimSpace | replaceRE "\\s+" " " | truncate 160 -}}
+        {{- with $summary -}}
+            {{- $entry = merge $entry (dict "summary" .) -}}
+        {{- end -}}
+        {{- $content := .Plain | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace -}}
+        {{- if gt $maxContent 0 -}}
+            {{- $content = substr $content 0 $maxContent -}}
+        {{- end -}}
+        {{- with $content -}}
+            {{- $entry = merge $entry (dict "content" .) -}}
+        {{- end -}}
+        {{- $index = $index | append $entry -}}
+    {{- end }}
+{{- end -}}
+{{- $index | jsonify -}}

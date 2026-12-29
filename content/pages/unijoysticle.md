@@ -28,9 +28,20 @@ It consists of:
 
 ### The _The Uni Games_ video game
 
-|            Main Menu            |             Level 1             |             Level 2             |
-|:-------------------------------:|:-------------------------------:|:-------------------------------:|
-| ![](/images/uni1_unigames1.png) | ![](/images/uni1_unigames2.png) | ![](/images/uni1_unigames3.png) |
+{{< gallery cols="3" >}}
+<figure>
+  <img src="/images/uni1_unigames1.png" alt="The Uni Games main menu screenshot on Commodore 64" loading="lazy" />
+  <figcaption>Main Menu</figcaption>
+</figure>
+<figure>
+  <img src="/images/uni1_unigames2.png" alt="The Uni Games Level 1 screenshot on Commodore 64" loading="lazy" />
+  <figcaption>Level 1</figcaption>
+</figure>
+<figure>
+  <img src="/images/uni1_unigames3.png" alt="The Uni Games Level 2 screenshot on Commodore 64" loading="lazy" />
+  <figcaption>Level 2</figcaption>
+</figure>
+{{< /gallery >}}
 
 Coded 100% in 6502 assembly language, this video game features:
 
@@ -60,7 +71,7 @@ machines.
 Decodes joystick movements sent from your smartphone. It forwards the received
 data back to the Commodore 64.
 
-![](/images/uni1_unigames_title.jpg)
+![The Uni Games running on Commodore 64 with UniJoystiCle](/images/uni1_unigames_title.jpg)
 <small>_The UniJoystiCle in all its beauty._</small>
 
 The WiFi device consists of:
@@ -68,7 +79,7 @@ The WiFi device consists of:
 - The firmware, that runs in the ESP8266 WiFi microcontroller
 - And the [board](https://oshpark.com/shared_projects/ylE6XNMG):
 
-![](/images/uni1_device.jpg)
+![UniJoystiCle WiFi device v0.4.1 circuit board](/images/uni1_device.jpg)
 <small>_UniJoystiCle WiFi device v0.4.1._</small>
 
 Coded 100% in C++, the firmware uses a fast network protocol. Responsiveness is
@@ -82,9 +93,17 @@ a top priority. Works with any ESP8266 module, and its range is more than
 
 ### The UniJoystiCle smartphone application
 
-|                                |                                |                                |
-|--------------------------------|--------------------------------|--------------------------------|
-| ![](/images/uni1_iphone1.jpeg) | ![](/images/uni1_iphone2.jpeg) | ![](/images/uni1_iphone3.jpeg) |
+{{< gallery cols="3" >}}
+<figure>
+  <img src="/images/uni1_iphone1.jpeg" alt="UniJoystiCle iPhone app UniJoystiCle mode" loading="lazy" />
+</figure>
+<figure>
+  <img src="/images/uni1_iphone2.jpeg" alt="UniJoystiCle iPhone app D-pad mode" loading="lazy" />
+</figure>
+<figure>
+  <img src="/images/uni1_iphone3.jpeg" alt="UniJoystiCle iPhone app Game Controller mode" loading="lazy" />
+</figure>
+{{< /gallery >}}
 
 This smartphone application reads the accelerometer data from the smartphone and
 converts it to joystick movements. It sends the data to the UniJoystiCle WiFi
@@ -121,16 +140,14 @@ the [source code and compile it yourself](https://github.com/ricardoquesada/unij
 
 ## What people are saying
 
-[![](https://lh3.googleusercontent.com/-IcyQi5pYYyA/V2l6oehKBDI/AAAAAAABecU/22wcMzCV-fYoOSjHRFW9UnjyzR6SryxJwCCo/s400/The_Verge_logo.svg.png)](http://www.theverge.com/circuitbreaker/2016/5/2/11564612/unicycle-video-game-controller-hack-commodore-64) [
-_"Unicycles are totally the next immersive video game
-experience"_](http://www.theverge.com/circuitbreaker/2016/5/2/11564612/unicycle-video-game-controller-hack-commodore-64)
-[![](https://lh3.googleusercontent.com/-zeMkobWc6sU/V2lzf2cfGuI/AAAAAAABeb4/weFs1GtVva0lBL0rdPwRL3epBfikqd9lACCo/s800/hack-a-day_site_logo_2.png)](http://hackaday.com/2016/04/27/the-immersive-vr-internet-of-things-unicycle) [
-_"The world’s first unicycle controller, and the first video game to use this
-truly immersive, better than
-Oculus"_](http://hackaday.com/2016/04/27/the-immersive-vr-internet-of-things-unicycle/)
-[![](https://lh3.googleusercontent.com/-PYqpZ5-9FEc/V2l2Jz3j0qI/AAAAAAABecI/FK3Qrl3MKKUmKie4HONIjewtSuSJVcpnACCo/s800/finalLogo_croppedx253.png)](http://www.epicthings.com/control-your-videogames-with-a-unicycle/) [
-_"You Can Finally Control A Video Game With A
-Unicycle"_](http://www.epicthings.com/control-your-videogames-with-a-unicycle/)
+> "Unicycles are totally the next immersive video game experience."
+> — [The Verge](http://www.theverge.com/circuitbreaker/2016/5/2/11564612/unicycle-video-game-controller-hack-commodore-64)
+
+> "The world's first unicycle controller, and the first video game to use this truly immersive, better than Oculus."
+> — [Hackaday](http://hackaday.com/2016/04/27/the-immersive-vr-internet-of-things-unicycle/)
+
+> "You Can Finally Control A Video Game With A Unicycle."
+> — [EpicThings](http://www.epicthings.com/control-your-videogames-with-a-unicycle/)
 
 ## Documentation
 
@@ -140,7 +157,7 @@ Unicycle"_](http://www.epicthings.com/control-your-videogames-with-a-unicycle/)
 
 ### Option A) The Board
 
-![](/images/uni1_device_assembled.jpg)
+![Assembled UniJoystiCle WiFi board](/images/uni1_device_assembled.jpg)
 <small>_The UniJoystiCle WiFi Board._</small>
 
 - $50 + shipping
@@ -148,7 +165,7 @@ Unicycle"_](http://www.epicthings.com/control-your-videogames-with-a-unicycle/)
 
 ### Option B) The Kit
 
-![](/images/uni1_device_kit.jpg)
+![UniJoystiCle WiFi DIY kit components](/images/uni1_device_kit.jpg)
 <small>_The UniJoystiCle WiFi Kit._</small>
 
 - $30 + shipping
