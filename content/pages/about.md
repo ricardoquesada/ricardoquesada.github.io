@@ -12,7 +12,7 @@ ShowPostNavLinks: false
 
 I'm Ricardo Quesada, a software developer who builds retro-computing tools, game engines, microcontroller firmware, hardware adapters, and creative software across different platforms and languages.
 
-Browse screenshots and details in the [Projects showcase](/projects/), or reach out via the [Contact page](/contact/).
+Browse screenshots and details in the [Projects showcase](/projects/), see my work history on [LinkedIn](https://www.linkedin.com/in/ricardoquesada/), or reach out via the [Contact page](/contact/).
 
 ## Projects
 
