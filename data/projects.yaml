@@ -3,7 +3,7 @@
 # - /projects/ showcase (layouts/shortcodes/projects-showcase.html)
 # - /about/ bio index (layouts/shortcodes/projects-index.html)
 #
-# Set status to "active" (currently maintained) or "archived" (past / no longer maintained).
+# Set status to "active" (currently maintained) or "archived" (past).
 
 projects:
   - name: "Regenerator 2000"
@@ -87,3 +87,9 @@ projects:
     url: "https://csdb.dk/scener/?id=27743"
     url_label: "CSDb ↗"
     summary: "Demoscene releases, chipdisks, and 6502/8088 size-coding experiments."
+
+  - name: "Erasoft — C64/C128 Games, Recracks & Trainers"
+    status: archived
+    url: "https://github.com/ricardoquesada/c64-c128-erasoft"
+    url_label: "GitHub ↗"
+    summary: "My first Commodore 64 and 128 games, intros, recracks, trainers, and tools from 1988–1992."
